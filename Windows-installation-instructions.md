@@ -1,5 +1,5 @@
-1. Download devkitARM. Follow the instructions.
-For Windows users, follow steps 4-6 from this tutorial instead:
+1. Download devkitARM. Follow the instructions in the installer.
+For Windows users, follow steps 4-6 from this tutorial as well:
 https://www.pokecommunity.com/showpost.php?p=8825585&postcount=96
 
 2. Download python (version 3.7.2).
