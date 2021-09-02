@@ -3,7 +3,7 @@ For Windows users, follow steps 4-6 from this tutorial as well:
 https://www.pokecommunity.com/showpost.php?p=8825585&postcount=96
 
 NOTE: It's important that the only devkitPro package on your system is devkitARM (as in delete the others if you 
-have them. Download python (version 3.7.2).
+have them.) Download python (version 3.7.2).
 After downloading and before proceeding to install make sure that the 'Add to path' 
 checkbox is ticked, otherwise you'll have to add the python path in the environment 
 variables manually.
@@ -38,5 +38,5 @@ type 'python scripts//make.py'. If you have never compiled before, the first tim
 compilation will take a few minutes. However, as long as you don't clean the build
 data, all following compilations will be much quicker.
   
-A new gba file will appear named as test.gba and an offsets.ini file.
-That is your resultant file.
+A new gba file will appear named test.gba (and an offsets.ini file.)
+That is your hacked ROM file. You can use that file in an emulator like mGBA to play the game, or write it to a Game Boy Advance flash cart and play it on original hardware.
