@@ -3,7 +3,7 @@ For Windows users, follow steps 4-6 from this tutorial as well:
 https://www.pokecommunity.com/showpost.php?p=8825585&postcount=96
 
 NOTE: It's important that the only devkitPro package on your system is devkitARM (as in delete the others if you 
-2. Download python (version 3.7.2).
+have them. Download python (version 3.7.2).
 After downloading and before proceeding to install make sure that the 'Add to path' 
 checkbox is ticked, otherwise you'll have to add the python path in the environment 
 variables manually.
@@ -14,7 +14,7 @@ remove it from your path before installing the newer version of Python.
 3. Download the ```master``` folder from this GitHub page.
 (click 'Clone or Download', then 'Download ZIP')
 
-4. Get your ROM, rename it BPRE0.gba and 
+4. Get your FireRed ROM, rename it BPRE0.gba and 
 place it the main (master) folder.
 
 5. To decide the offsets where you want to insert the code:
