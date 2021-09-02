@@ -2,6 +2,7 @@
 For Windows users, follow steps 4-6 from this tutorial as well:
 https://www.pokecommunity.com/showpost.php?p=8825585&postcount=96
 
+NOTE: It's important that the only devkitPro package on your system is devkitARM (as in delete the others if you 
 2. Download python (version 3.7.2).
 After downloading and before proceeding to install make sure that the 'Add to path' 
 checkbox is ticked, otherwise you'll have to add the python path in the environment 
@@ -29,7 +30,7 @@ while holding the shift key.
 8. Only if you would like to use the data extractor, in the command prompt window,
 type 'python scripts//data_extractor.py' This extracts the graphics data from 
 BPRE0.gba and places it in the directory *extracted*. Make sure to update the
-files in *src* with this extracted data. Do not overwrite the files in *src*.
+files in **src** with this extracted data. Do not overwrite the files in **src**.
 Only replace Pokémon that are in your hack. Leave the expanded graphics data alone.
 
 9. Once you're done editing the source files to your liking, in the command prompt window, 
